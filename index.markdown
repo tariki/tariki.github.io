@@ -38,3 +38,5 @@ layout: home
   - cutup-machineはClaude Codeで仕様駆動開発を実践しています。cutup-machine開発における仕様駆動開発についての解説になります。
 - [25年前のゲームを3日で蘇らせた話 — XShipWars 移植事例](/docs/2026-10-07-legacy-code-modernization/)
   - xshipwarsはClaude Codeで移植しました。xshipwars移植における、Claude Codeを使ったレガシーコードの移植の進め方についての解説になります。
+- [javascript-gauntlet を AI だけで4人協力プレイ化した](/docs/2026-12-17-gauntlet-implementation/)
+  - javascript-gauntletのマルチプレイ対応は、Claude Codeで仕様駆動開発を実践して実装しました。1人用の既存ゲームを、最大4人のローカル・オンライン協力プレイに対応させた進め方と設計についての解説になります。
